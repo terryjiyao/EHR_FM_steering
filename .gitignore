@@ -3,3 +3,18 @@ data/
 *.parquet
 .env
 __pycache__/
+# local models and person-level data / intermediate outputs (never commit)
+model/
+case_counts/
+disease_data/
+snomed_mapping/
+*.npz
+*.joblib
+result/**/embeddings/
+result/**/steering_runs/
+result/**/learned_steering_emb/
+result/**/runs/
+logs/
+*.sh
+# summary-level result tables are tracked
+!result/**/*.csv
